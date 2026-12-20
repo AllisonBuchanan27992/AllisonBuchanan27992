@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello, I'm AllisonBuchanan27992 🐛
 
-<!--
-**AllisonBuchanan27992/AllisonBuchanan27992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · Building CLI tools
 
-Here are some ideas to get you started:
+- Big on notebooks
+- Usually outside when the weather cooperates
+- CLI design
+- side projects
+- debugging
+- 📍 Based in Princeton, United States
+- 💬 Ask me about CSS
+- 🌱 Learning Italian and Portuguese
+- 🎯 Interested in CLI design and side projects
+- ⚡ I still keep a TODO.txt.
+- 🔨 Building a bot for personal use
+- 🧪 Exploring performance
+- 📚 Learning Lua and SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Have a good one!_
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
